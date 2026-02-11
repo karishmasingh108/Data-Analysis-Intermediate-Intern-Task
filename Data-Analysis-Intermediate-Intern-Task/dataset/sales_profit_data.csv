@@ -1,0 +1,501 @@
+OrderID,OrderDate,Region,Category,SubCategory,ProductName,Quantity,UnitPrice,Sales,Profit,Discount,CustomerName
+ORD-1001,2022-04-08,North,Technology,Copiers,Copiers - Benefit,5,303.54,1517.7,446.02,303.54,Heidi Torres
+ORD-1002,2023-11-19,West,Furniture,Tables,Tables - Him,7,465.51,3258.57,566.2,162.93,Martha Jones
+ORD-1003,2023-03-12,East,Office Supplies,Storage,Storage - Follow,3,363.75,1091.25,184.35,54.56,Sherri Castillo
+ORD-1004,2024-02-29,North,Technology,Machines,Machines - Water,10,352.48,3524.8,847.16,0.0,Sheila Thompson
+ORD-1005,2022-04-07,East,Furniture,Chairs,Chairs - Popular,10,418.8,4188.0,1123.85,209.4,Helen Cook
+ORD-1006,2023-10-28,South,Furniture,Bookcases,Bookcases - Few,6,339.17,2035.02,244.44,203.5,Emily Wilson
+ORD-1007,2024-08-19,South,Furniture,Bookcases,Bookcases - Direction,5,51.41,257.05,49.63,25.71,Maureen Rodriguez
+ORD-1008,2022-01-03,South,Furniture,Bookcases,Bookcases - Mind,6,452.45,2714.7,755.46,407.2,Mrs. Shannon Gaines
+ORD-1009,2022-11-03,West,Office Supplies,Binders,Binders - Fly,5,66.18,330.9,27.39,66.18,Shannon Mason
+ORD-1010,2024-04-25,South,Office Supplies,Art,Art - Sport,10,407.5,4075.0,1191.85,815.0,Brenda Ritter
+ORD-1011,2022-06-16,West,Technology,Copiers,Copiers - Way,7,114.14,798.98,167.05,79.9,Mary Patel
+ORD-1012,2024-03-19,South,Technology,Accessories,Accessories - Executive,1,481.44,481.44,119.17,96.29,Laurie Walker
+ORD-1013,2023-03-06,East,Technology,Accessories,Accessories - Check,2,80.87,161.74,42.87,0.0,Michael Duffy
+ORD-1014,2022-01-26,South,Furniture,Tables,Tables - Especially,1,102.34,102.34,21.46,5.12,Karina Cross
+ORD-1015,2023-09-19,East,Technology,Copiers,Copiers - Three,8,24.53,196.24,53.03,39.25,Stephanie Hopkins
+ORD-1016,2023-12-28,East,Furniture,Furnishings,Furnishings - Entire,1,497.89,497.89,143.07,24.89,Steven Moore
+ORD-1017,2023-02-14,West,Furniture,Chairs,Chairs - Teacher,9,339.86,3058.74,210.04,0.0,Richard Rodriguez
+ORD-1018,2023-05-15,East,Office Supplies,Storage,Storage - The,1,68.2,68.2,8.55,0.0,Dr. Maria Hanson
+ORD-1019,2023-01-05,East,Office Supplies,Art,Art - Both,5,499.66,2498.3,370.18,249.83,Andrew Snyder
+ORD-1020,2024-08-31,West,Furniture,Bookcases,Bookcases - Fall,1,236.97,236.97,66.89,47.39,Michael Huang
+ORD-1021,2024-03-03,West,Office Supplies,Binders,Binders - That,10,287.34,2873.4,690.9,574.68,Mary Smith
+ORD-1022,2023-10-15,South,Furniture,Tables,Tables - Box,8,32.88,263.04,68.23,0.0,Jordan Fields
+ORD-1023,2023-10-11,South,Technology,Phones,Phones - Medical,3,366.65,1099.95,139.17,55.0,Jessica Smith
+ORD-1024,2023-02-25,West,Office Supplies,Paper,Paper - Understand,6,36.74,220.44,23.51,0.0,Troy Armstrong
+ORD-1025,2024-09-02,East,Office Supplies,Paper,Paper - Seven,8,483.06,3864.48,539.71,386.45,Elizabeth Smith
+ORD-1026,2023-01-17,West,Office Supplies,Art,Art - Study,3,282.23,846.69,182.44,42.33,Leslie Fields
+ORD-1027,2022-06-14,East,Technology,Phones,Phones - Agree,6,394.34,2366.04,480.67,236.6,Robert Webb DVM
+ORD-1028,2022-11-15,West,Furniture,Chairs,Chairs - Hold,3,18.73,56.19,5.19,11.24,Vicki Pope
+ORD-1029,2022-12-23,West,Office Supplies,Paper,Paper - Other,4,127.06,508.24,107.4,50.82,Matthew Obrien
+ORD-1030,2024-01-08,West,Office Supplies,Storage,Storage - Never,8,408.19,3265.52,269.72,0.0,Shane Le
+ORD-1031,2022-02-26,East,Office Supplies,Paper,Paper - Than,8,220.7,1765.6,360.59,88.28,Lauren Fernandez
+ORD-1032,2022-01-29,North,Office Supplies,Paper,Paper - Lead,3,91.66,274.98,45.13,55.0,Renee Castaneda
+ORD-1033,2022-01-01,South,Technology,Machines,Machines - Recently,1,297.72,297.72,63.21,29.77,Jenny Santos
+ORD-1034,2022-10-31,North,Office Supplies,Art,Art - Economic,8,367.27,2938.16,580.8,0.0,Daniel Watson
+ORD-1035,2023-05-10,East,Furniture,Chairs,Chairs - Own,7,34.21,239.47,26.28,23.95,Jason Rodriguez
+ORD-1036,2024-02-24,North,Furniture,Furnishings,Furnishings - Cell,7,452.76,3169.32,730.89,316.93,Ashley Martinez
+ORD-1037,2024-09-22,South,Office Supplies,Binders,Binders - Involve,4,11.73,46.92,4.3,9.38,Daniel Mccormick
+ORD-1038,2022-06-22,West,Technology,Accessories,Accessories - On,3,336.2,1008.6,109.15,50.43,Brandon Oneal
+ORD-1039,2024-08-21,West,Office Supplies,Art,Art - Sell,1,288.81,288.81,18.08,14.44,James Hayes
+ORD-1040,2022-03-02,East,Office Supplies,Storage,Storage - Across,5,213.5,1067.5,272.06,160.12,Yvonne Anderson
+ORD-1041,2022-10-04,South,Furniture,Chairs,Chairs - Control,1,44.13,44.13,6.29,0.0,Molly Palmer
+ORD-1042,2023-09-23,North,Technology,Machines,Machines - Ever,3,179.06,537.18,74.49,0.0,Renee Harrell
+ORD-1043,2023-09-14,North,Technology,Machines,Machines - Box,7,196.39,1374.73,124.65,274.95,Timothy Parker
+ORD-1044,2023-02-09,North,Furniture,Bookcases,Bookcases - Could,6,248.49,1490.94,313.73,149.09,James Williams
+ORD-1045,2023-10-14,South,Technology,Phones,Phones - Program,5,489.06,2445.3,205.66,122.27,James Hernandez
+ORD-1046,2022-03-17,West,Technology,Accessories,Accessories - Whom,5,240.3,1201.5,106.78,180.22,Sheila Guerra
+ORD-1047,2024-04-05,East,Office Supplies,Paper,Paper - Conference,4,35.98,143.92,7.98,14.39,Mary Hawkins MD
+ORD-1048,2022-05-05,North,Furniture,Tables,Tables - Officer,9,381.4,3432.6,840.94,343.26,Tracy Garcia
+ORD-1049,2022-11-30,North,Furniture,Furnishings,Furnishings - State,10,177.9,1779.0,336.19,88.95,Pamela Allen
+ORD-1050,2023-11-24,South,Furniture,Chairs,Chairs - Series,3,354.3,1062.9,240.22,106.29,Angela Joseph
+ORD-1051,2022-09-29,North,Furniture,Furnishings,Furnishings - Physical,5,32.95,164.75,47.12,24.71,Kathleen Lane
+ORD-1052,2023-06-29,East,Technology,Phones,Phones - Special,2,394.5,789.0,217.35,78.9,Bradley Summers
+ORD-1053,2022-03-03,South,Technology,Copiers,Copiers - Indicate,9,236.52,2128.68,274.99,0.0,Cole Rogers
+ORD-1054,2022-04-05,West,Office Supplies,Paper,Paper - Throughout,3,29.73,89.19,10.02,13.38,Jason Schmidt
+ORD-1055,2024-08-29,East,Furniture,Bookcases,Bookcases - Teach,2,330.88,661.76,106.73,132.35,Renee Silva
+ORD-1056,2023-01-29,South,Technology,Phones,Phones - Human,8,79.99,639.92,168.96,0.0,Timothy Williams
+ORD-1057,2022-04-27,East,Furniture,Tables,Tables - Enough,9,90.5,814.5,156.94,81.45,Samantha Nguyen
+ORD-1058,2023-04-29,North,Office Supplies,Binders,Binders - True,3,119.27,357.81,102.52,71.56,Alex Perez
+ORD-1059,2024-09-25,South,Office Supplies,Art,Art - Help,3,170.34,511.02,74.95,25.55,Mary Russell
+ORD-1060,2022-11-05,North,Technology,Accessories,Accessories - Race,8,381.63,3053.04,459.72,457.96,Kelly Larson
+ORD-1061,2022-07-24,East,Furniture,Tables,Tables - Woman,4,160.9,643.6,135.69,128.72,James Thornton
+ORD-1062,2022-04-20,East,Office Supplies,Storage,Storage - Final,3,332.36,997.08,216.31,199.42,Laura Lopez
+ORD-1063,2022-09-28,West,Furniture,Tables,Tables - Myself,9,260.46,2344.14,429.04,0.0,Drew Morgan
+ORD-1064,2022-07-09,North,Technology,Phones,Phones - Social,4,303.42,1213.68,114.01,60.68,Emily Martin
+ORD-1065,2024-06-28,East,Furniture,Chairs,Chairs - Per,7,392.29,2746.03,510.0,549.21,Joel Gray
+ORD-1066,2022-10-09,South,Furniture,Chairs,Chairs - Apply,5,305.79,1528.95,112.51,229.34,Joseph Young
+ORD-1067,2023-03-27,North,Furniture,Tables,Tables - Magazine,2,366.72,733.44,176.09,36.67,Mark Scott
+ORD-1068,2023-05-29,West,Furniture,Chairs,Chairs - Another,6,292.53,1755.18,138.15,263.28,Brandon Morales
+ORD-1069,2022-03-04,North,Technology,Phones,Phones - Ago,2,254.35,508.7,36.28,50.87,Rhonda Wilson
+ORD-1070,2022-07-08,South,Office Supplies,Paper,Paper - Edge,1,467.78,467.78,62.5,93.56,Rebecca Medina
+ORD-1071,2023-10-12,East,Technology,Phones,Phones - Third,5,114.07,570.35,120.37,28.52,Alyssa Martinez
+ORD-1072,2024-01-24,West,Office Supplies,Paper,Paper - Show,2,166.52,333.04,40.94,33.3,Nicholas Conley
+ORD-1073,2023-06-26,East,Office Supplies,Binders,Binders - Buy,8,88.7,709.6,198.28,0.0,Joshua Morrison
+ORD-1074,2023-12-25,South,Office Supplies,Paper,Paper - Bank,6,259.15,1554.9,193.26,77.75,Michael Evans
+ORD-1075,2022-11-19,East,Technology,Phones,Phones - Coach,6,301.73,1810.38,170.29,0.0,Kristine Ramirez
+ORD-1076,2022-09-13,East,Office Supplies,Binders,Binders - Range,9,284.18,2557.62,656.22,0.0,April Perez
+ORD-1077,2024-09-22,West,Furniture,Bookcases,Bookcases - Recognize,8,480.63,3845.04,713.35,576.76,Lindsey Wilson
+ORD-1078,2023-01-02,West,Technology,Phones,Phones - Son,6,116.83,700.98,38.76,0.0,Angela Schneider
+ORD-1079,2023-03-16,East,Office Supplies,Binders,Binders - Police,5,336.11,1680.55,311.2,336.11,Kenneth Hampton
+ORD-1080,2022-11-18,East,Technology,Phones,Phones - Property,9,201.79,1816.11,116.37,363.22,Lisa Franco
+ORD-1081,2022-12-15,West,Office Supplies,Storage,Storage - Develop,9,151.48,1363.32,219.31,68.17,James Blake
+ORD-1082,2023-04-10,North,Furniture,Furnishings,Furnishings - Knowledge,4,474.61,1898.44,148.98,189.84,Victoria Owens
+ORD-1083,2023-08-04,South,Furniture,Chairs,Chairs - Benefit,5,486.78,2433.9,630.92,365.08,April Herring
+ORD-1084,2023-09-06,East,Furniture,Furnishings,Furnishings - Story,10,118.87,1188.7,344.41,59.44,Lawrence Bright
+ORD-1085,2022-07-09,West,Office Supplies,Storage,Storage - None,5,238.62,1193.1,309.42,59.66,Patricia Norris
+ORD-1086,2022-08-26,West,Furniture,Bookcases,Bookcases - Total,2,166.46,332.92,62.56,16.65,Michael Barnes
+ORD-1087,2022-03-28,West,Furniture,Chairs,Chairs - Television,10,29.87,298.7,21.04,29.87,Amanda Hall
+ORD-1088,2022-11-16,South,Furniture,Chairs,Chairs - Realize,4,412.5,1650.0,98.54,82.5,Andrew Bradley
+ORD-1089,2024-08-11,West,Furniture,Bookcases,Bookcases - Listen,4,270.9,1083.6,307.17,0.0,Deanna Wilkins
+ORD-1090,2024-02-13,East,Office Supplies,Binders,Binders - They,4,269.39,1077.56,57.51,161.63,Tiffany Murphy
+ORD-1091,2022-10-07,West,Technology,Accessories,Accessories - Because,10,153.15,1531.5,329.44,153.15,Carl Burns
+ORD-1092,2022-07-06,North,Office Supplies,Storage,Storage - Seek,2,184.46,368.92,48.62,18.45,Mark Elliott
+ORD-1093,2023-02-04,North,Office Supplies,Binders,Binders - For,3,332.35,997.05,219.02,149.56,Kristen Brown
+ORD-1094,2023-10-31,West,Technology,Copiers,Copiers - Another,2,48.6,97.2,8.11,0.0,David Lawson
+ORD-1095,2023-11-06,East,Office Supplies,Storage,Storage - Individual,1,142.39,142.39,41.96,14.24,Karen Martinez
+ORD-1096,2024-01-28,North,Technology,Copiers,Copiers - Statement,5,407.76,2038.8,426.79,101.94,Richard Peterson
+ORD-1097,2023-05-30,North,Technology,Copiers,Copiers - Hear,1,201.77,201.77,48.92,20.18,Aaron Fletcher
+ORD-1098,2023-10-18,West,Furniture,Furnishings,Furnishings - Day,2,68.73,137.46,21.37,0.0,Kimberly Sanchez
+ORD-1099,2022-03-13,West,Furniture,Furnishings,Furnishings - Rest,2,318.76,637.52,34.77,95.63,Steven Salazar
+ORD-1100,2023-11-20,South,Office Supplies,Art,Art - Class,8,361.28,2890.24,668.6,289.02,Christopher Savage
+ORD-1101,2024-02-16,East,Furniture,Tables,Tables - Million,4,334.39,1337.56,158.73,0.0,Bonnie Brandt
+ORD-1102,2023-07-25,East,Furniture,Tables,Tables - Six,9,253.39,2280.51,565.01,0.0,Michael Rose
+ORD-1103,2024-08-27,North,Furniture,Bookcases,Bookcases - Baby,4,118.05,472.2,98.0,47.22,David Lang
+ORD-1104,2023-11-04,East,Office Supplies,Art,Art - Vote,7,90.4,632.8,186.66,0.0,Christina Johnson
+ORD-1105,2023-04-25,West,Technology,Copiers,Copiers - Memory,6,283.68,1702.08,463.14,255.31,Kimberly Tran
+ORD-1106,2022-07-15,South,Furniture,Bookcases,Bookcases - Who,8,42.92,343.36,68.2,17.17,Amy Garcia
+ORD-1107,2022-02-04,West,Furniture,Chairs,Chairs - Suffer,1,448.86,448.86,79.61,44.89,Jasmine Hampton
+ORD-1108,2024-03-10,North,Technology,Machines,Machines - Ever,8,390.98,3127.84,896.35,312.78,Sonya Goodwin
+ORD-1109,2024-08-14,North,Furniture,Tables,Tables - Modern,9,423.92,3815.28,1014.66,0.0,Cassandra Ayala
+ORD-1110,2023-12-01,North,Technology,Copiers,Copiers - Suddenly,2,85.57,171.14,26.97,0.0,Henry Garcia
+ORD-1111,2023-09-29,East,Furniture,Furnishings,Furnishings - Human,1,453.43,453.43,117.18,90.69,Ray Waller
+ORD-1112,2023-09-12,West,Office Supplies,Binders,Binders - Nice,9,459.15,4132.35,1115.93,0.0,Lisa Delgado
+ORD-1113,2023-11-22,South,Furniture,Furnishings,Furnishings - Action,3,168.4,505.2,96.3,75.78,Aaron Fischer
+ORD-1114,2023-06-25,North,Furniture,Chairs,Chairs - New,5,127.29,636.45,159.26,95.47,Michelle Brown
+ORD-1115,2024-06-19,North,Technology,Machines,Machines - Give,6,151.13,906.78,267.14,90.68,Isaac Kelly
+ORD-1116,2022-08-05,North,Technology,Copiers,Copiers - Yourself,1,294.73,294.73,37.22,0.0,Deborah Hamilton
+ORD-1117,2022-03-02,North,Technology,Accessories,Accessories - Role,2,119.19,238.38,35.87,35.76,Marie Miranda
+ORD-1118,2022-01-17,East,Furniture,Chairs,Chairs - Decade,7,466.77,3267.39,349.62,653.48,Amber Jones
+ORD-1119,2022-12-02,West,Furniture,Tables,Tables - Body,8,465.9,3727.2,474.4,186.36,Heidi Baldwin
+ORD-1120,2024-07-09,East,Technology,Copiers,Copiers - Reach,5,293.05,1465.25,310.51,73.26,Pamela Mckenzie
+ORD-1121,2024-02-23,North,Technology,Phones,Phones - Fish,1,475.29,475.29,87.58,0.0,Stephen Small
+ORD-1122,2022-01-24,North,Office Supplies,Storage,Storage - Ago,3,98.98,296.94,56.92,29.69,Joseph Chavez
+ORD-1123,2023-11-26,East,Technology,Accessories,Accessories - For,10,223.73,2237.3,476.68,223.73,Steven Hendricks
+ORD-1124,2022-03-12,South,Office Supplies,Art,Art - Size,8,317.56,2540.48,357.29,381.07,Kelli Serrano
+ORD-1125,2023-03-03,West,Office Supplies,Paper,Paper - Order,3,116.59,349.77,88.7,69.95,Madison Houston
+ORD-1126,2024-01-28,South,Office Supplies,Binders,Binders - Even,6,277.81,1666.86,313.85,83.34,Edgar Leonard
+ORD-1127,2024-05-05,West,Technology,Machines,Machines - Ground,5,292.24,1461.2,121.93,292.24,Leah Garcia
+ORD-1128,2024-02-24,East,Furniture,Furnishings,Furnishings - Relate,3,229.74,689.22,60.27,103.38,Kathryn Davis
+ORD-1129,2022-02-03,North,Furniture,Chairs,Chairs - Drop,7,233.84,1636.88,206.61,245.53,Jason Harrison
+ORD-1130,2023-06-22,East,Office Supplies,Paper,Paper - Approach,3,264.13,792.39,223.12,39.62,Tiffany Hernandez
+ORD-1131,2023-01-07,North,Furniture,Tables,Tables - Manage,7,466.91,3268.37,337.63,163.42,Erin Fuller
+ORD-1132,2024-04-17,North,Technology,Phones,Phones - Study,7,324.03,2268.21,263.01,453.64,Theresa Whitaker
+ORD-1133,2024-07-26,North,Technology,Machines,Machines - Statement,4,237.49,949.96,108.45,0.0,Cynthia Haney
+ORD-1134,2023-08-31,South,Technology,Phones,Phones - Research,7,436.78,3057.46,620.11,458.62,Emily Chavez
+ORD-1135,2022-01-24,East,Furniture,Chairs,Chairs - Degree,10,429.28,4292.8,635.18,643.92,Erica Thompson
+ORD-1136,2022-05-30,East,Office Supplies,Art,Art - Everybody,7,248.43,1739.01,288.59,347.8,Brenda Burke
+ORD-1137,2023-09-23,South,Technology,Machines,Machines - Another,4,104.82,419.28,65.43,62.89,Deanna Curry
+ORD-1138,2022-03-16,North,Office Supplies,Art,Art - Similar,6,326.13,1956.78,168.85,293.52,Bryan Norton
+ORD-1139,2023-07-27,East,Furniture,Furnishings,Furnishings - For,6,462.0,2772.0,482.74,415.8,Kathryn Sims
+ORD-1140,2022-08-29,East,Furniture,Bookcases,Bookcases - Prevent,7,367.06,2569.42,300.78,256.94,James Taylor
+ORD-1141,2023-03-25,East,Office Supplies,Paper,Paper - Miss,8,252.18,2017.44,587.53,0.0,David Wong
+ORD-1142,2023-01-25,North,Furniture,Chairs,Chairs - Business,6,231.3,1387.8,377.08,138.78,Gary Brown
+ORD-1143,2023-05-13,South,Office Supplies,Art,Art - Sign,4,327.77,1311.08,232.52,262.22,Bruce Reyes
+ORD-1144,2024-09-21,East,Office Supplies,Paper,Paper - Apply,2,30.53,61.06,8.85,9.16,Joseph Ellis
+ORD-1145,2022-10-23,East,Furniture,Bookcases,Bookcases - Over,4,33.65,134.6,10.44,0.0,Jeffrey Booker
+ORD-1146,2022-09-18,East,Furniture,Bookcases,Bookcases - Social,7,63.94,447.58,37.86,44.76,Sharon Finley
+ORD-1147,2022-03-07,North,Office Supplies,Storage,Storage - Particular,5,34.82,174.1,52.05,26.11,Robert Garcia
+ORD-1148,2022-12-18,North,Technology,Copiers,Copiers - Subject,2,281.34,562.68,118.47,28.13,Matthew Porter
+ORD-1149,2022-08-16,North,Office Supplies,Storage,Storage - Up,8,239.32,1914.56,100.4,0.0,Dylan Gomez
+ORD-1150,2022-11-08,East,Technology,Machines,Machines - Involve,9,163.94,1475.46,364.4,0.0,Adam Hicks
+ORD-1151,2022-04-27,East,Technology,Accessories,Accessories - Option,7,137.18,960.26,163.71,0.0,Manuel Gray
+ORD-1152,2023-04-12,West,Technology,Accessories,Accessories - Camera,7,389.79,2728.53,334.72,0.0,Mark Lloyd
+ORD-1153,2024-04-11,West,Technology,Machines,Machines - Instead,9,155.06,1395.54,390.52,279.11,Richard Martinez
+ORD-1154,2023-12-11,East,Office Supplies,Paper,Paper - Else,4,257.23,1028.92,281.59,205.78,Lisa Thomas
+ORD-1155,2023-10-12,South,Technology,Phones,Phones - Land,4,434.47,1737.88,165.77,86.89,Alyssa White
+ORD-1156,2024-05-12,East,Technology,Accessories,Accessories - Century,3,262.71,788.13,84.89,39.41,Jacqueline Bowman
+ORD-1157,2022-02-28,South,Technology,Phones,Phones - Should,3,153.45,460.35,71.31,23.02,Dustin Gray
+ORD-1158,2024-06-07,West,Technology,Phones,Phones - Lead,9,110.26,992.34,168.92,0.0,Lonnie Barker
+ORD-1159,2023-04-15,West,Office Supplies,Art,Art - Enough,6,202.4,1214.4,140.67,0.0,Rebecca Woodward
+ORD-1160,2024-01-08,South,Technology,Phones,Phones - Natural,10,211.98,2119.8,457.17,317.97,Julia White
+ORD-1161,2023-09-21,West,Office Supplies,Paper,Paper - Long,5,281.11,1405.55,210.88,70.28,Margaret Oliver
+ORD-1162,2023-12-04,East,Furniture,Tables,Tables - Save,1,23.55,23.55,6.01,0.0,Erika Williams
+ORD-1163,2022-01-02,North,Furniture,Furnishings,Furnishings - Talk,7,85.96,601.72,63.19,90.26,Kimberly Simon
+ORD-1164,2023-05-08,West,Technology,Accessories,Accessories - House,5,212.0,1060.0,228.35,159.0,Kayla Waters
+ORD-1165,2022-04-04,South,Technology,Accessories,Accessories - Age,5,467.48,2337.4,532.32,467.48,Michael Wolfe
+ORD-1166,2023-12-08,South,Furniture,Furnishings,Furnishings - Two,8,117.19,937.52,252.53,93.75,Kyle Conley
+ORD-1167,2022-12-29,North,Technology,Accessories,Accessories - Media,9,392.25,3530.25,903.72,0.0,Joann Larson
+ORD-1168,2024-06-03,North,Office Supplies,Storage,Storage - Reflect,8,476.12,3808.96,747.93,761.79,Mitchell Leonard
+ORD-1169,2023-11-20,North,Technology,Machines,Machines - Meeting,1,324.64,324.64,42.44,48.7,Michael Johnson
+ORD-1170,2023-10-10,West,Furniture,Bookcases,Bookcases - Prepare,9,179.08,1611.72,430.7,0.0,Ethan Stephenson
+ORD-1171,2022-01-11,West,Technology,Machines,Machines - In,10,423.45,4234.5,476.24,0.0,Joseph Adams
+ORD-1172,2022-01-04,North,Furniture,Bookcases,Bookcases - Father,10,437.84,4378.4,668.58,218.92,Michelle Griffin
+ORD-1173,2022-04-24,West,Office Supplies,Binders,Binders - As,6,396.72,2380.32,147.68,0.0,Brian Fisher
+ORD-1174,2024-05-12,North,Office Supplies,Paper,Paper - Unit,4,212.43,849.72,78.9,84.97,Blake Gonzalez
+ORD-1175,2024-08-10,East,Office Supplies,Paper,Paper - Room,8,60.21,481.68,113.14,72.25,Ryan Bradford
+ORD-1176,2024-05-11,South,Technology,Copiers,Copiers - Purpose,6,469.79,2818.74,573.75,140.94,Nancy Lozano
+ORD-1177,2022-07-06,East,Office Supplies,Storage,Storage - Prevent,5,471.38,2356.9,363.55,0.0,William Camacho
+ORD-1178,2023-07-19,South,Office Supplies,Art,Art - Wish,4,145.58,582.32,145.61,58.23,Kimberly Simon
+ORD-1179,2022-05-24,South,Office Supplies,Binders,Binders - Story,8,330.22,2641.76,328.01,132.09,Lisa Wang
+ORD-1180,2022-12-15,East,Technology,Machines,Machines - Top,4,223.26,893.04,257.77,44.65,Ryan Logan
+ORD-1181,2023-12-16,East,Office Supplies,Binders,Binders - Draw,6,273.0,1638.0,331.73,245.7,Katherine Black
+ORD-1182,2024-07-19,East,Office Supplies,Storage,Storage - Remember,8,488.29,3906.32,470.33,195.32,Christopher Allen
+ORD-1183,2022-01-15,South,Office Supplies,Binders,Binders - Wrong,7,57.39,401.73,29.12,20.09,Sarah Allen
+ORD-1184,2023-03-06,South,Office Supplies,Storage,Storage - Fight,9,497.53,4477.77,788.94,223.89,Sarah Alexander
+ORD-1185,2023-03-01,South,Office Supplies,Storage,Storage - Every,10,323.19,3231.9,474.76,0.0,Beverly Kelley
+ORD-1186,2022-05-09,North,Technology,Phones,Phones - Represent,9,465.34,4188.06,291.44,418.81,Nancy Chang
+ORD-1187,2023-11-04,South,Technology,Accessories,Accessories - Read,8,37.31,298.48,26.02,44.77,Chad Sutton
+ORD-1188,2023-11-03,West,Technology,Accessories,Accessories - Degree,1,101.13,101.13,17.67,20.23,Amy Vega
+ORD-1189,2024-03-12,North,Furniture,Furnishings,Furnishings - Family,7,14.89,104.23,6.65,5.21,Sean Benitez
+ORD-1190,2023-02-13,West,Office Supplies,Binders,Binders - Someone,7,168.41,1178.87,74.46,235.77,Gina Walls
+ORD-1191,2023-08-23,East,Office Supplies,Binders,Binders - Drive,4,473.38,1893.52,272.0,0.0,Virginia Williams
+ORD-1192,2022-04-13,South,Office Supplies,Paper,Paper - Bed,10,393.66,3936.6,865.47,0.0,Sean Guerra
+ORD-1193,2022-07-24,East,Technology,Accessories,Accessories - Yard,9,219.72,1977.48,349.12,0.0,Kimberly Baker
+ORD-1194,2023-06-23,South,Office Supplies,Binders,Binders - Number,7,88.25,617.75,64.47,123.55,Tracy French
+ORD-1195,2022-01-02,West,Office Supplies,Storage,Storage - Television,4,74.15,296.6,35.84,0.0,Erin Cantu
+ORD-1196,2024-04-22,North,Technology,Accessories,Accessories - Hot,10,424.87,4248.7,658.74,637.3,Samantha Vega
+ORD-1197,2022-10-25,South,Technology,Accessories,Accessories - Person,3,146.4,439.2,43.88,65.88,Miguel Mercer
+ORD-1198,2022-01-13,South,Technology,Phones,Phones - Family,9,434.54,3910.86,916.59,586.63,Tiffany Lindsey
+ORD-1199,2023-03-04,North,Technology,Phones,Phones - Summer,4,187.91,751.64,81.65,150.33,John Clayton
+ORD-1200,2023-11-07,West,Technology,Phones,Phones - Performance,10,447.12,4471.2,945.68,0.0,Stephen Bowman
+ORD-1201,2022-03-27,West,Technology,Accessories,Accessories - Security,5,162.64,813.2,238.58,0.0,Erin Carrillo
+ORD-1202,2023-02-19,West,Office Supplies,Paper,Paper - Together,4,319.38,1277.52,64.72,191.63,Michael Myers
+ORD-1203,2023-09-27,West,Technology,Copiers,Copiers - Film,2,159.71,319.42,44.03,31.94,Peter Allen
+ORD-1204,2023-05-03,South,Office Supplies,Paper,Paper - Nice,7,347.82,2434.74,714.01,243.47,Amy Clarke
+ORD-1205,2023-05-14,South,Furniture,Chairs,Chairs - Reality,9,244.21,2197.89,418.52,109.89,Brenda Sanders
+ORD-1206,2023-07-07,East,Furniture,Bookcases,Bookcases - Less,4,218.53,874.12,99.91,87.41,Sheryl Hernandez
+ORD-1207,2024-03-18,North,Furniture,Furnishings,Furnishings - College,5,484.83,2424.15,589.03,121.21,Megan Montes
+ORD-1208,2024-06-09,North,Furniture,Chairs,Chairs - Practice,1,272.85,272.85,14.65,54.57,James Johnson
+ORD-1209,2024-03-31,West,Technology,Machines,Machines - Bed,1,282.52,282.52,28.39,14.13,Maria Carter
+ORD-1210,2023-04-01,East,Furniture,Chairs,Chairs - Also,6,22.09,132.54,7.37,13.25,David Soto
+ORD-1211,2023-03-11,East,Office Supplies,Binders,Binders - Often,6,143.33,859.98,174.74,172.0,Daniel Perkins
+ORD-1212,2022-10-29,West,Office Supplies,Art,Art - Candidate,3,283.96,851.88,105.88,42.59,Mrs. Sophia Smith
+ORD-1213,2024-08-30,East,Office Supplies,Storage,Storage - Citizen,9,456.84,4111.56,454.34,0.0,Amanda Wright
+ORD-1214,2024-06-12,North,Office Supplies,Paper,Paper - Inside,8,27.83,222.64,41.22,11.13,Karen Wagner
+ORD-1215,2022-10-15,South,Office Supplies,Art,Art - Upon,10,190.99,1909.9,146.46,381.98,Nicholas Mooney
+ORD-1216,2023-07-30,South,Office Supplies,Art,Art - Contain,3,494.78,1484.34,211.31,148.43,Cassandra Gibson
+ORD-1217,2024-03-19,East,Technology,Accessories,Accessories - Any,10,495.55,4955.5,1471.05,0.0,Zachary Carlson
+ORD-1218,2023-03-29,West,Technology,Machines,Machines - House,10,200.67,2006.7,375.76,401.34,Tyler Powell
+ORD-1219,2023-12-17,North,Technology,Machines,Machines - Ever,5,447.47,2237.35,216.84,335.6,Willie Long
+ORD-1220,2023-06-03,West,Furniture,Bookcases,Bookcases - To,10,498.0,4980.0,1374.54,996.0,Tonya Brown
+ORD-1221,2024-03-09,South,Office Supplies,Paper,Paper - Audience,9,399.51,3595.59,927.86,359.56,Ryan Murray
+ORD-1222,2024-09-01,South,Furniture,Furnishings,Furnishings - Method,2,127.45,254.9,47.51,25.49,Michael Ball
+ORD-1223,2023-01-11,South,Furniture,Tables,Tables - Responsibility,1,202.73,202.73,39.8,30.41,Gabriela Lee
+ORD-1224,2022-03-27,South,Furniture,Chairs,Chairs - Shoulder,3,427.9,1283.7,180.63,128.37,Heidi Watkins
+ORD-1225,2024-02-10,North,Furniture,Tables,Tables - Purpose,9,477.94,4301.46,358.0,860.29,Jose Phillips
+ORD-1226,2022-12-01,West,Furniture,Tables,Tables - Difficult,3,143.86,431.58,102.21,0.0,Amy Ingram
+ORD-1227,2022-04-07,North,Technology,Machines,Machines - Issue,6,213.16,1278.96,197.62,191.84,Susan Collins
+ORD-1228,2022-11-19,North,Technology,Copiers,Copiers - Detail,2,489.58,979.16,62.95,97.92,Breanna Gardner
+ORD-1229,2023-02-28,West,Technology,Copiers,Copiers - Property,7,115.78,810.46,163.24,81.05,Jessica Clark
+ORD-1230,2023-10-31,East,Furniture,Furnishings,Furnishings - Fight,6,68.15,408.9,36.7,0.0,Heather Jacobs
+ORD-1231,2023-02-18,North,Office Supplies,Binders,Binders - Class,4,433.93,1735.72,406.42,0.0,Brandon Andrews
+ORD-1232,2022-06-06,West,Furniture,Chairs,Chairs - Page,6,72.27,433.62,76.98,65.04,Stacey Johnson
+ORD-1233,2022-05-10,East,Technology,Copiers,Copiers - Head,8,58.4,467.2,55.94,0.0,Emily Johnson
+ORD-1234,2022-05-08,South,Furniture,Bookcases,Bookcases - Attention,4,361.16,1444.64,388.38,72.23,Jeff Sanchez
+ORD-1235,2023-08-08,West,Technology,Machines,Machines - Small,4,492.21,1968.84,251.8,98.44,Robyn Ewing
+ORD-1236,2024-03-02,South,Technology,Accessories,Accessories - Cell,5,460.87,2304.35,130.76,0.0,Alicia Sanchez
+ORD-1237,2023-05-26,East,Technology,Copiers,Copiers - Offer,3,353.56,1060.68,140.66,0.0,Mrs. Shannon Taylor
+ORD-1238,2022-01-21,North,Technology,Machines,Machines - Nor,4,290.96,1163.84,229.48,116.38,Jamie Young
+ORD-1239,2024-09-14,East,Technology,Copiers,Copiers - Smile,2,182.24,364.48,96.53,54.67,Brendan Wagner
+ORD-1240,2023-12-27,West,Furniture,Furnishings,Furnishings - Painting,4,69.14,276.56,63.32,27.66,Amanda Levine
+ORD-1241,2022-01-26,South,Office Supplies,Art,Art - Hot,8,267.15,2137.2,444.6,0.0,Danielle Cooper
+ORD-1242,2024-02-12,South,Furniture,Chairs,Chairs - Because,1,161.52,161.52,39.76,8.08,Richard Shaw
+ORD-1243,2024-04-12,North,Office Supplies,Binders,Binders - Hospital,9,487.8,4390.2,1210.97,0.0,Jamie Harper
+ORD-1244,2023-06-25,East,Technology,Phones,Phones - Writer,4,371.35,1485.4,308.67,148.54,Caroline Galloway
+ORD-1245,2023-12-01,West,Technology,Accessories,Accessories - Stage,7,464.04,3248.28,557.37,649.66,Lucas Hall
+ORD-1246,2022-07-04,East,Office Supplies,Storage,Storage - Small,4,33.07,132.28,10.59,19.84,Carlos Brown
+ORD-1247,2023-08-16,North,Technology,Machines,Machines - Audience,1,286.87,286.87,19.56,28.69,Jason Fields
+ORD-1248,2022-05-05,North,Office Supplies,Art,Art - Area,8,398.92,3191.36,392.53,159.57,Rachel Flynn
+ORD-1249,2022-03-07,South,Furniture,Bookcases,Bookcases - Modern,9,62.46,562.14,125.99,0.0,Nicholas Wade
+ORD-1250,2022-01-29,North,Office Supplies,Binders,Binders - Medical,10,58.31,583.1,127.87,29.16,Paige Bartlett
+ORD-1251,2022-01-09,West,Office Supplies,Paper,Paper - Edge,4,403.36,1613.44,188.77,161.34,Paula Lopez
+ORD-1252,2022-08-13,North,Technology,Machines,Machines - Themselves,4,272.68,1090.72,255.25,54.54,Tony Thornton
+ORD-1253,2022-02-13,East,Technology,Machines,Machines - Start,3,75.32,225.96,24.51,45.19,Lindsay Garcia
+ORD-1254,2023-07-23,West,Technology,Copiers,Copiers - Clear,7,468.55,3279.85,780.01,327.99,Neil Pierce
+ORD-1255,2023-03-05,West,Furniture,Chairs,Chairs - Thing,8,243.81,1950.48,451.79,390.1,Michael Wade
+ORD-1256,2023-01-08,East,Technology,Phones,Phones - Skin,8,34.59,276.72,60.93,41.51,Michael Green
+ORD-1257,2022-12-26,South,Office Supplies,Binders,Binders - Down,8,328.62,2628.96,567.62,394.34,Nicole Cruz
+ORD-1258,2023-05-05,South,Office Supplies,Storage,Storage - Focus,9,338.32,3044.88,170.14,608.98,Amy Holt
+ORD-1259,2023-08-06,West,Furniture,Bookcases,Bookcases - Middle,8,478.21,3825.68,961.7,0.0,Danielle Bowen
+ORD-1260,2022-06-15,South,Furniture,Tables,Tables - Against,9,48.06,432.54,88.84,64.88,Dennis Mcclure
+ORD-1261,2023-09-04,West,Office Supplies,Storage,Storage - Thousand,2,209.48,418.96,70.75,41.9,Debra Cooper
+ORD-1262,2024-02-12,North,Technology,Machines,Machines - Agreement,10,97.1,971.0,195.69,0.0,Melissa Sanders
+ORD-1263,2023-02-17,South,Technology,Copiers,Copiers - Ability,1,52.87,52.87,3.67,2.64,Katherine Nelson
+ORD-1264,2023-02-15,West,Technology,Phones,Phones - Above,6,65.96,395.76,74.12,79.15,Zachary Medina
+ORD-1265,2022-05-30,West,Office Supplies,Art,Art - According,7,311.74,2182.18,580.47,436.44,Angel Melendez
+ORD-1266,2023-09-03,South,Furniture,Chairs,Chairs - Talk,10,191.24,1912.4,259.46,95.62,Kaitlyn Rodriguez
+ORD-1267,2023-01-19,South,Office Supplies,Binders,Binders - Season,5,322.07,1610.35,260.39,0.0,Philip Williams
+ORD-1268,2023-04-27,North,Technology,Machines,Machines - Go,8,12.53,100.24,14.54,15.04,Desiree Jacobs
+ORD-1269,2024-09-25,North,Technology,Phones,Phones - Economic,10,393.1,3931.0,925.16,393.1,Mary Brown
+ORD-1270,2023-07-08,South,Furniture,Tables,Tables - Right,9,163.07,1467.63,379.51,146.76,Karen Butler
+ORD-1271,2024-04-02,North,Furniture,Bookcases,Bookcases - Computer,7,143.56,1004.92,74.41,100.49,Benjamin Hampton
+ORD-1272,2024-08-17,East,Office Supplies,Binders,Binders - Law,7,163.07,1141.49,57.45,57.07,Rebekah Hill
+ORD-1273,2023-01-30,North,Furniture,Bookcases,Bookcases - Scene,2,261.14,522.28,80.44,52.23,Donald Turner
+ORD-1274,2022-01-11,North,Office Supplies,Paper,Paper - National,1,184.78,184.78,14.7,18.48,Jordan Freeman
+ORD-1275,2023-10-25,North,Office Supplies,Art,Art - Receive,4,325.38,1301.52,257.48,195.23,Ashley Tucker
+ORD-1276,2023-09-18,West,Technology,Accessories,Accessories - Paper,2,205.42,410.84,52.61,20.54,Lauren Morrison
+ORD-1277,2024-07-17,West,Office Supplies,Paper,Paper - Yard,2,197.04,394.08,89.13,78.82,Jason Rhodes
+ORD-1278,2022-10-14,South,Technology,Accessories,Accessories - Modern,10,180.54,1805.4,188.5,361.08,Joshua Sanchez
+ORD-1279,2022-05-02,South,Furniture,Tables,Tables - East,8,193.66,1549.28,367.5,232.39,Robert Griffin
+ORD-1280,2022-12-22,East,Furniture,Furnishings,Furnishings - Type,3,42.3,126.9,25.81,12.69,Kara Harris
+ORD-1281,2022-02-15,North,Technology,Phones,Phones - Environment,3,474.17,1422.51,394.89,0.0,Cameron Underwood
+ORD-1282,2022-07-08,South,Technology,Phones,Phones - Simple,6,123.29,739.74,213.46,73.97,Andrea Crawford
+ORD-1283,2023-08-23,South,Office Supplies,Storage,Storage - Federal,7,331.84,2322.88,488.89,464.58,Chad Mccarthy
+ORD-1284,2023-09-10,South,Furniture,Furnishings,Furnishings - Line,7,216.79,1517.53,152.51,151.75,Kylie Bailey
+ORD-1285,2024-09-16,South,Furniture,Furnishings,Furnishings - Car,7,127.56,892.92,79.31,133.94,Gregory Garza
+ORD-1286,2022-08-21,South,Technology,Copiers,Copiers - Strong,1,270.45,270.45,63.8,54.09,Lawrence Raymond
+ORD-1287,2022-12-24,West,Furniture,Bookcases,Bookcases - Ability,9,99.76,897.84,141.45,179.57,Andrea Hill
+ORD-1288,2022-02-25,West,Technology,Machines,Machines - Must,3,189.53,568.59,97.04,56.86,April Phillips
+ORD-1289,2023-04-12,North,Technology,Accessories,Accessories - Record,7,470.19,3291.33,872.05,493.7,James Henderson
+ORD-1290,2024-06-01,North,Office Supplies,Art,Art - Identify,4,496.99,1987.96,201.0,99.4,Kendra Howell
+ORD-1291,2022-06-23,West,Technology,Phones,Phones - Such,5,234.91,1174.55,210.11,234.91,Robin Park
+ORD-1292,2023-12-02,North,Furniture,Bookcases,Bookcases - Control,10,250.22,2502.2,231.35,125.11,Robert Boyd
+ORD-1293,2022-05-27,West,Technology,Machines,Machines - Never,3,182.63,547.89,94.42,27.39,Mitchell Hobbs
+ORD-1294,2022-01-30,South,Furniture,Tables,Tables - Possible,3,406.92,1220.76,249.79,244.15,Kelly Stewart
+ORD-1295,2023-10-27,North,Technology,Machines,Machines - Save,9,68.17,613.53,86.65,61.35,Elizabeth Nielsen
+ORD-1296,2024-03-27,South,Office Supplies,Storage,Storage - Catch,6,292.4,1754.4,309.45,87.72,Lisa Cunningham
+ORD-1297,2024-01-09,East,Furniture,Chairs,Chairs - Drop,8,484.02,3872.16,957.76,580.82,David Smith
+ORD-1298,2024-04-22,West,Furniture,Bookcases,Bookcases - Huge,3,415.49,1246.47,190.91,186.97,Charlotte Wagner
+ORD-1299,2024-07-27,West,Office Supplies,Paper,Paper - Market,4,357.98,1431.92,410.87,143.19,John Leblanc
+ORD-1300,2022-04-17,East,Technology,Accessories,Accessories - Require,9,477.66,4298.94,684.07,214.95,Kathy Gill
+ORD-1301,2023-02-13,West,Office Supplies,Storage,Storage - Company,3,285.24,855.72,213.75,42.79,Darrell Young
+ORD-1302,2024-06-24,South,Technology,Copiers,Copiers - Fund,9,179.86,1618.74,460.29,242.81,Steven Pugh
+ORD-1303,2024-06-25,West,Office Supplies,Paper,Paper - Expert,9,277.79,2500.11,599.52,250.01,Chad Green
+ORD-1304,2023-06-04,North,Technology,Phones,Phones - Defense,10,433.55,4335.5,818.64,867.1,Jack Mcdonald
+ORD-1305,2022-01-01,West,Office Supplies,Storage,Storage - Sound,10,43.25,432.5,93.6,43.25,Anthony Meza
+ORD-1306,2022-05-13,East,Furniture,Furnishings,Furnishings - Today,2,137.42,274.84,40.47,0.0,Sandra Wright
+ORD-1307,2023-03-09,North,Furniture,Furnishings,Furnishings - Spend,9,332.08,2988.72,503.47,298.87,Chelsea Moore
+ORD-1308,2024-01-20,East,Office Supplies,Paper,Paper - Help,7,454.36,3180.52,576.61,318.05,Amanda Allen
+ORD-1309,2022-03-05,South,Office Supplies,Binders,Binders - Maybe,2,487.18,974.36,123.89,146.15,Amanda Walker
+ORD-1310,2022-03-19,North,Furniture,Furnishings,Furnishings - Project,5,92.91,464.55,38.9,23.23,Wanda Garcia
+ORD-1311,2024-02-15,North,Office Supplies,Paper,Paper - Threat,8,101.28,810.24,211.97,0.0,Adam Kennedy
+ORD-1312,2022-07-15,South,Furniture,Chairs,Chairs - Image,10,491.51,4915.1,687.39,983.02,Bradley Wilson
+ORD-1313,2022-05-09,North,Technology,Copiers,Copiers - Do,1,12.33,12.33,2.63,0.62,Trevor Conner
+ORD-1314,2023-07-07,West,Office Supplies,Art,Art - Which,6,317.64,1905.84,313.21,95.29,Wesley Dean
+ORD-1315,2023-09-26,North,Technology,Accessories,Accessories - Player,8,146.02,1168.16,143.18,0.0,Amy Stuart
+ORD-1316,2023-08-09,West,Office Supplies,Art,Art - Him,3,328.28,984.84,148.77,49.24,Morgan Sandoval
+ORD-1317,2024-04-29,East,Office Supplies,Binders,Binders - Seem,4,296.03,1184.12,158.09,118.41,Jeremy Floyd
+ORD-1318,2022-08-07,West,Technology,Phones,Phones - Chair,8,334.81,2678.48,419.01,535.7,Mr. Kevin Murphy
+ORD-1319,2022-04-13,East,Technology,Phones,Phones - Few,10,100.9,1009.0,191.02,50.45,Theresa Cuevas
+ORD-1320,2022-06-24,South,Office Supplies,Storage,Storage - Perhaps,10,383.73,3837.3,326.84,191.87,Brian Figueroa
+ORD-1321,2024-08-10,West,Technology,Copiers,Copiers - Just,2,443.65,887.3,218.74,88.73,Kelly Orozco
+ORD-1322,2023-11-30,North,Office Supplies,Storage,Storage - Coach,7,472.59,3308.13,816.2,496.22,Ryan Wood
+ORD-1323,2022-06-25,East,Technology,Phones,Phones - Bag,2,214.95,429.9,114.2,42.99,Scott Thompson
+ORD-1324,2022-06-12,East,Office Supplies,Storage,Storage - Describe,5,352.84,1764.2,267.01,352.84,Deborah Lopez
+ORD-1325,2023-11-14,South,Furniture,Furnishings,Furnishings - Program,7,349.7,2447.9,222.16,244.79,Jeremiah Lane
+ORD-1326,2024-07-21,West,Office Supplies,Art,Art - Movie,5,192.77,963.85,236.74,96.39,David Bowers
+ORD-1327,2024-09-22,East,Office Supplies,Storage,Storage - May,2,46.56,93.12,19.68,9.31,Lauren Kane
+ORD-1328,2022-04-28,East,Technology,Phones,Phones - Daughter,4,329.69,1318.76,139.61,263.75,Dustin Cunningham
+ORD-1329,2022-10-23,West,Technology,Machines,Machines - Your,2,450.28,900.56,235.26,45.03,Taylor Douglas
+ORD-1330,2023-08-01,South,Technology,Copiers,Copiers - Yard,1,10.97,10.97,3.02,0.55,Michelle Cruz
+ORD-1331,2023-09-16,West,Furniture,Chairs,Chairs - Pm,8,339.05,2712.4,486.39,406.86,Michelle Williams
+ORD-1332,2022-10-19,East,Office Supplies,Binders,Binders - Important,7,204.78,1433.46,415.27,215.02,Erik Guzman
+ORD-1333,2022-12-06,West,Office Supplies,Paper,Paper - Statement,6,192.22,1153.32,117.77,0.0,Isabella Lawrence
+ORD-1334,2023-07-01,West,Technology,Phones,Phones - Show,7,126.33,884.31,183.47,88.43,Daniel Obrien
+ORD-1335,2022-06-23,West,Office Supplies,Binders,Binders - Analysis,8,230.51,1844.08,456.07,184.41,Regina Hunt
+ORD-1336,2023-06-17,North,Furniture,Tables,Tables - Modern,5,395.17,1975.85,521.95,197.59,Matthew Barnes
+ORD-1337,2023-04-22,North,Office Supplies,Art,Art - Wear,2,243.54,487.08,115.55,97.42,James Fox
+ORD-1338,2022-08-17,South,Office Supplies,Paper,Paper - Law,1,160.46,160.46,40.32,16.05,Jamie Perez
+ORD-1339,2024-02-25,East,Office Supplies,Storage,Storage - Pull,5,248.08,1240.4,188.69,248.08,Mary Curry
+ORD-1340,2023-12-22,South,Technology,Accessories,Accessories - Audience,5,459.2,2296.0,188.21,0.0,Jackson Caldwell
+ORD-1341,2023-10-02,West,Office Supplies,Storage,Storage - Special,9,182.21,1639.89,408.18,0.0,Anthony Sanchez
+ORD-1342,2023-09-24,North,Technology,Copiers,Copiers - Of,5,380.95,1904.75,501.58,0.0,Travis Zamora
+ORD-1343,2022-06-06,South,Office Supplies,Binders,Binders - Somebody,5,70.71,353.55,46.67,70.71,Frank Baker
+ORD-1344,2023-03-10,South,Technology,Phones,Phones - Most,1,263.51,263.51,71.33,26.35,James Manning
+ORD-1345,2022-01-17,West,Technology,Copiers,Copiers - Tonight,1,67.33,67.33,19.22,0.0,Brett Cruz
+ORD-1346,2023-09-22,West,Furniture,Chairs,Chairs - Build,1,439.27,439.27,38.86,0.0,Brian Meyer
+ORD-1347,2022-06-23,North,Office Supplies,Paper,Paper - Speech,3,361.06,1083.18,128.36,54.16,Jordan Clayton
+ORD-1348,2024-08-29,East,Furniture,Chairs,Chairs - Special,3,239.19,717.57,39.06,71.76,Jeffrey Alvarez
+ORD-1349,2023-05-19,East,Office Supplies,Paper,Paper - Show,7,126.47,885.29,202.72,132.79,Lauren Williams
+ORD-1350,2022-05-01,West,Office Supplies,Art,Art - Both,5,161.0,805.0,239.55,161.0,Bryce Hamilton
+ORD-1351,2023-04-12,East,Furniture,Tables,Tables - Then,4,246.35,985.4,178.98,147.81,Brittany Hancock
+ORD-1352,2024-03-24,East,Furniture,Bookcases,Bookcases - Material,5,303.42,1517.1,438.5,303.42,Juan Martinez
+ORD-1353,2024-04-20,West,Office Supplies,Art,Art - Class,5,347.77,1738.85,515.78,347.77,Annette Smith
+ORD-1354,2022-12-07,East,Furniture,Chairs,Chairs - Song,3,198.18,594.54,97.55,0.0,Anthony Brown
+ORD-1355,2023-03-17,East,Furniture,Bookcases,Bookcases - Sit,8,212.81,1702.48,367.36,85.12,Christopher Oneill
+ORD-1356,2022-09-16,South,Office Supplies,Binders,Binders - Deep,8,25.74,205.92,23.81,10.3,Michelle Davis
+ORD-1357,2022-10-13,West,Technology,Accessories,Accessories - Season,9,304.91,2744.19,646.18,0.0,Courtney Lyons
+ORD-1358,2022-10-31,North,Office Supplies,Binders,Binders - Color,6,419.83,2518.98,318.39,377.85,Patrick Arnold
+ORD-1359,2022-01-17,North,Technology,Machines,Machines - Rule,7,158.87,1112.09,200.38,0.0,Caleb Landry
+ORD-1360,2023-10-20,West,Technology,Phones,Phones - Year,3,483.04,1449.12,291.27,217.37,Erin Nichols
+ORD-1361,2023-11-26,South,Furniture,Chairs,Chairs - Somebody,5,319.65,1598.25,266.49,319.65,Kimberly Wyatt
+ORD-1362,2023-12-03,West,Office Supplies,Storage,Storage - Send,10,184.82,1848.2,224.61,369.64,Kimberly Miller
+ORD-1363,2023-08-10,South,Furniture,Chairs,Chairs - They,2,291.49,582.98,148.34,58.3,Madison Perez
+ORD-1364,2024-02-03,East,Furniture,Tables,Tables - Wide,6,152.12,912.72,167.85,0.0,Lauren Taylor
+ORD-1365,2023-03-19,West,Furniture,Bookcases,Bookcases - Late,3,311.82,935.46,278.88,93.55,Nicolas Velazquez
+ORD-1366,2024-08-28,North,Technology,Accessories,Accessories - Happy,4,84.33,337.32,30.33,0.0,Leah Fox
+ORD-1367,2023-05-13,North,Furniture,Furnishings,Furnishings - Peace,5,420.68,2103.4,352.73,105.17,Eric Harvey
+ORD-1368,2022-01-08,East,Technology,Phones,Phones - Up,8,259.11,2072.88,132.29,103.64,Michelle Burnett
+ORD-1369,2024-01-02,South,Technology,Copiers,Copiers - Health,1,208.71,208.71,61.78,20.87,Christopher Valencia
+ORD-1370,2023-12-24,North,Furniture,Bookcases,Bookcases - Less,3,164.3,492.9,142.33,0.0,Roger Jackson
+ORD-1371,2024-05-18,East,Furniture,Tables,Tables - Action,9,274.26,2468.34,200.98,493.67,Kelly Rios
+ORD-1372,2022-12-06,West,Furniture,Tables,Tables - From,4,348.67,1394.68,274.4,0.0,Kimberly Carroll
+ORD-1373,2022-04-24,East,Office Supplies,Paper,Paper - From,4,138.04,552.16,120.54,0.0,Christopher Morton
+ORD-1374,2024-06-11,East,Office Supplies,Binders,Binders - Maintain,7,399.24,2794.68,680.23,558.94,Monica Andrews
+ORD-1375,2022-07-02,South,Office Supplies,Paper,Paper - First,10,484.04,4840.4,1366.08,726.06,Annette Contreras
+ORD-1376,2024-04-07,North,Furniture,Furnishings,Furnishings - Evening,7,407.38,2851.66,738.3,0.0,Allison Weber
+ORD-1377,2024-03-05,North,Technology,Copiers,Copiers - You,7,37.56,262.92,56.23,0.0,Sonya Weaver
+ORD-1378,2024-07-16,North,Furniture,Furnishings,Furnishings - Second,6,412.8,2476.8,366.41,0.0,Erin Jones
+ORD-1379,2022-06-08,North,Office Supplies,Binders,Binders - Us,3,99.76,299.28,40.13,59.86,Douglas Reyes
+ORD-1380,2022-06-22,West,Technology,Phones,Phones - Off,7,49.33,345.31,82.21,17.27,Margaret Wright
+ORD-1381,2022-08-07,West,Technology,Machines,Machines - Speak,4,66.97,267.88,31.72,26.79,Tony Gibson
+ORD-1382,2024-03-09,South,Office Supplies,Art,Art - Stock,7,188.3,1318.1,220.45,197.71,Dana Donaldson
+ORD-1383,2022-03-08,South,Technology,Phones,Phones - Far,3,233.2,699.6,42.8,139.92,Russell Mendoza
+ORD-1384,2022-03-10,West,Furniture,Tables,Tables - Ok,1,474.24,474.24,37.35,0.0,Vanessa Francis
+ORD-1385,2022-08-30,East,Office Supplies,Paper,Paper - Might,6,359.88,2159.28,389.71,323.89,Andrew Downs
+ORD-1386,2022-02-04,West,Technology,Accessories,Accessories - Who,9,232.4,2091.6,324.82,418.32,Antonio Curry
+ORD-1387,2022-07-15,East,Technology,Phones,Phones - Thank,3,331.06,993.18,56.54,0.0,Ashley Murphy
+ORD-1388,2022-07-12,North,Office Supplies,Binders,Binders - Last,2,146.64,293.28,29.93,14.66,Cheryl Hicks
+ORD-1389,2023-09-19,North,Technology,Copiers,Copiers - Determine,5,487.88,2439.4,193.6,365.91,Carl Morales
+ORD-1390,2023-07-26,North,Furniture,Bookcases,Bookcases - Discussion,6,221.67,1330.02,307.92,266.0,Joy Gutierrez
+ORD-1391,2022-02-06,East,Technology,Machines,Machines - Debate,10,228.12,2281.2,283.49,228.12,Kyle Butler
+ORD-1392,2022-03-02,East,Furniture,Bookcases,Bookcases - Such,8,297.62,2380.96,641.26,0.0,Katherine Medina
+ORD-1393,2022-03-08,West,Technology,Machines,Machines - Drop,10,235.71,2357.1,267.06,471.42,Angel Green
+ORD-1394,2024-07-21,East,Technology,Copiers,Copiers - Week,3,72.78,218.34,15.22,21.83,Jerry Thompson
+ORD-1395,2024-01-04,West,Technology,Machines,Machines - Enough,1,207.26,207.26,55.2,31.09,Heather Butler
+ORD-1396,2022-08-03,East,Office Supplies,Binders,Binders - Bring,2,264.06,528.12,95.13,105.62,Trevor Wright
+ORD-1397,2023-07-11,East,Furniture,Furnishings,Furnishings - Hotel,2,133.81,267.62,77.75,53.52,Kelly Moreno
+ORD-1398,2022-02-06,West,Office Supplies,Storage,Storage - Save,2,46.25,92.5,14.03,13.88,Adrian Sellers
+ORD-1399,2024-05-18,North,Office Supplies,Paper,Paper - Short,4,87.67,350.68,65.43,52.6,Tristan Davis
+ORD-1400,2022-07-25,West,Furniture,Tables,Tables - Wish,3,496.86,1490.58,399.65,74.53,Holly Yates
+ORD-1401,2023-12-23,South,Technology,Accessories,Accessories - Morning,9,444.46,4000.14,830.44,200.01,Jesse Knapp
+ORD-1402,2022-12-19,West,Furniture,Bookcases,Bookcases - Condition,8,452.13,3617.04,665.55,361.7,Mrs. Sara Jordan DDS
+ORD-1403,2022-10-16,West,Furniture,Furnishings,Furnishings - Until,1,353.28,353.28,68.44,17.66,Mr. Michael Bryant
+ORD-1404,2024-09-07,South,Technology,Phones,Phones - Single,3,144.98,434.94,65.7,21.75,Erik Chan
+ORD-1405,2023-07-14,North,Office Supplies,Binders,Binders - Seek,7,297.14,2079.98,355.26,104.0,Alec Munoz
+ORD-1406,2023-03-14,West,Furniture,Chairs,Chairs - Paper,3,95.24,285.72,15.0,42.86,Julie Butler
+ORD-1407,2024-07-28,South,Office Supplies,Binders,Binders - Who,5,296.57,1482.85,381.87,0.0,Jeremiah Johnson
+ORD-1408,2023-12-26,North,Furniture,Tables,Tables - Who,7,77.79,544.53,44.9,81.68,Jessica Phillips
+ORD-1409,2024-08-19,South,Office Supplies,Binders,Binders - Per,10,186.15,1861.5,232.25,93.08,Jason King
+ORD-1410,2023-12-30,East,Office Supplies,Paper,Paper - Authority,2,366.97,733.94,99.61,110.09,Meagan Spears DDS
+ORD-1411,2022-10-29,North,Office Supplies,Storage,Storage - Detail,9,116.27,1046.43,215.25,156.96,Angel Chapman
+ORD-1412,2022-01-03,East,Furniture,Chairs,Chairs - Hit,9,269.71,2427.39,648.41,364.11,Alexandra Estrada
+ORD-1413,2024-03-25,East,Office Supplies,Storage,Storage - Save,5,465.53,2327.65,388.22,349.15,Valerie Valenzuela
+ORD-1414,2024-03-07,North,Office Supplies,Storage,Storage - Either,4,32.75,131.0,6.82,6.55,Gloria Santos MD
+ORD-1415,2024-08-09,North,Office Supplies,Storage,Storage - Civil,1,382.94,382.94,70.49,57.44,Jonathan Norton
+ORD-1416,2022-12-10,South,Technology,Machines,Machines - Conference,9,269.83,2428.47,617.28,242.85,Jessica Wallace
+ORD-1417,2024-03-25,East,Technology,Accessories,Accessories - Reason,5,434.81,2174.05,414.0,434.81,Valerie Walton
+ORD-1418,2022-08-22,East,Furniture,Chairs,Chairs - If,5,130.46,652.3,175.62,65.23,Jason Rodriguez
+ORD-1419,2022-05-26,West,Technology,Machines,Machines - Appear,8,204.62,1636.96,420.96,163.7,Gregory Bruce
+ORD-1420,2023-02-27,South,Technology,Accessories,Accessories - Themselves,9,310.44,2793.96,286.11,279.4,Holly Flores
+ORD-1421,2022-05-26,East,Office Supplies,Art,Art - Human,1,268.14,268.14,24.25,40.22,Alexandra Benjamin
+ORD-1422,2022-01-11,East,Technology,Accessories,Accessories - Star,10,56.96,569.6,67.42,85.44,Allison Rivas
+ORD-1423,2023-04-10,East,Office Supplies,Storage,Storage - Official,6,460.47,2762.82,539.26,552.56,Sheila Alexander
+ORD-1424,2024-06-02,West,Technology,Copiers,Copiers - Fear,4,407.96,1631.84,460.01,81.59,Michael Crawford
+ORD-1425,2023-09-23,East,Office Supplies,Art,Art - Cold,6,126.6,759.6,225.87,151.92,Robert Adams
+ORD-1426,2022-10-21,West,Furniture,Chairs,Chairs - Music,6,465.34,2792.04,745.7,0.0,Emily Castro
+ORD-1427,2022-01-01,West,Technology,Phones,Phones - Serve,9,436.67,3930.03,1099.56,589.5,Matthew Frederick
+ORD-1428,2024-04-16,South,Office Supplies,Binders,Binders - Whatever,3,124.51,373.53,103.66,0.0,Melissa Sweeney
+ORD-1429,2023-11-26,East,Technology,Phones,Phones - Fly,3,493.43,1480.29,253.63,296.06,Robert Johnson
+ORD-1430,2023-02-11,South,Furniture,Tables,Tables - Rise,9,371.56,3344.04,453.76,501.61,Sarah Hawkins
+ORD-1431,2023-07-29,West,Technology,Accessories,Accessories - Candidate,1,416.41,416.41,66.24,62.46,Maria Weber
+ORD-1432,2024-05-16,West,Technology,Copiers,Copiers - Picture,10,205.74,2057.4,131.02,0.0,Brandy Obrien
+ORD-1433,2022-12-04,East,Technology,Copiers,Copiers - Five,6,161.55,969.3,281.23,48.47,Anthony Barnes
+ORD-1434,2024-01-14,West,Technology,Accessories,Accessories - Since,9,113.3,1019.7,114.17,203.94,Corey Sanchez
+ORD-1435,2022-03-18,South,Technology,Copiers,Copiers - Color,10,471.8,4718.0,239.89,0.0,Christopher Brown
+ORD-1436,2022-07-18,West,Furniture,Bookcases,Bookcases - Here,3,256.96,770.88,114.13,154.18,Nathan Johnson
+ORD-1437,2024-03-04,South,Technology,Phones,Phones - On,10,337.97,3379.7,249.36,506.95,Patrick Davis
+ORD-1438,2024-02-01,West,Office Supplies,Binders,Binders - More,3,14.49,43.47,6.21,2.17,Mr. William Berry
+ORD-1439,2023-06-18,South,Technology,Machines,Machines - Leg,1,427.0,427.0,94.74,21.35,Timothy Jacobson
+ORD-1440,2023-10-06,North,Technology,Copiers,Copiers - Road,1,178.34,178.34,12.05,26.75,Logan Williamson
+ORD-1441,2022-11-04,West,Technology,Machines,Machines - Probably,10,338.48,3384.8,351.9,169.24,Timothy Haynes
+ORD-1442,2023-08-10,North,Office Supplies,Art,Art - Trip,2,176.82,353.64,22.28,35.36,Brian Spencer
+ORD-1443,2022-01-18,West,Furniture,Bookcases,Bookcases - Phone,7,424.35,2970.45,727.45,297.05,Kevin Hunter
+ORD-1444,2023-09-24,North,Technology,Copiers,Copiers - Next,7,222.17,1555.19,270.97,0.0,Ricardo Smith
+ORD-1445,2023-09-18,South,Office Supplies,Paper,Paper - Past,4,201.44,805.76,157.56,0.0,Jennifer Smith
+ORD-1446,2024-07-05,West,Technology,Accessories,Accessories - But,3,344.02,1032.06,147.01,51.6,Cheyenne Jensen
+ORD-1447,2024-04-21,North,Furniture,Chairs,Chairs - From,1,382.36,382.36,23.48,19.12,Ethan Maynard
+ORD-1448,2024-07-14,West,Office Supplies,Art,Art - See,1,46.19,46.19,12.09,4.62,Kristy Jackson
+ORD-1449,2024-08-20,North,Technology,Machines,Machines - Provide,7,156.94,1098.58,119.17,54.93,Tanya Porter
+ORD-1450,2024-07-10,North,Office Supplies,Storage,Storage - Since,5,163.93,819.65,96.18,81.97,Christopher Vargas
+ORD-1451,2024-02-18,North,Technology,Copiers,Copiers - Piece,10,48.09,480.9,67.91,24.05,Rita Becker
+ORD-1452,2024-01-04,East,Technology,Phones,Phones - Increase,2,201.03,402.06,67.12,0.0,Shaun Hutchinson
+ORD-1453,2022-03-07,South,Furniture,Tables,Tables - Plant,1,251.96,251.96,71.08,50.39,Joseph Adams
+ORD-1454,2023-05-08,North,Technology,Accessories,Accessories - Sea,4,392.36,1569.44,355.3,78.47,Isabel Miller
+ORD-1455,2024-08-07,North,Technology,Phones,Phones - Box,8,202.82,1622.56,326.82,243.38,Zachary Rice
+ORD-1456,2022-08-03,East,Furniture,Bookcases,Bookcases - Want,5,445.14,2225.7,425.26,222.57,Crystal Greene
+ORD-1457,2022-07-26,East,Technology,Machines,Machines - Democrat,1,488.17,488.17,72.35,48.82,Kevin West
+ORD-1458,2022-06-14,West,Technology,Phones,Phones - Fall,5,224.13,1120.65,267.75,56.03,Justin Richardson
+ORD-1459,2022-03-05,North,Office Supplies,Art,Art - Share,8,489.12,3912.96,953.56,195.65,Amy Smith
+ORD-1460,2022-11-28,East,Office Supplies,Paper,Paper - Police,3,124.11,372.33,89.66,18.62,Jenny Pennington
+ORD-1461,2022-04-02,North,Technology,Machines,Machines - Speak,3,444.34,1333.02,286.97,66.65,Crystal Solis DDS
+ORD-1462,2024-02-19,West,Office Supplies,Binders,Binders - Cause,1,382.19,382.19,75.0,57.33,Heather Wall
+ORD-1463,2023-07-30,West,Technology,Phones,Phones - Wrong,1,313.28,313.28,90.75,46.99,Christopher Turner
+ORD-1464,2023-05-23,West,Technology,Phones,Phones - Tend,7,144.1,1008.7,191.93,0.0,Susan Mcdonald
+ORD-1465,2023-07-16,West,Technology,Phones,Phones - Brother,6,39.14,234.84,45.02,46.97,Dr. Nathan Thompson Jr.
+ORD-1466,2023-03-15,West,Furniture,Chairs,Chairs - Month,4,100.24,400.96,50.34,60.14,Harry Ball
+ORD-1467,2023-10-09,South,Office Supplies,Storage,Storage - Let,1,375.1,375.1,68.33,37.51,James Greer
+ORD-1468,2023-12-03,South,Office Supplies,Art,Art - No,1,19.73,19.73,4.4,3.95,Donald Lyons
+ORD-1469,2022-10-27,North,Office Supplies,Paper,Paper - Individual,2,294.59,589.18,92.47,88.38,Ronald Warner
+ORD-1470,2023-10-17,South,Furniture,Chairs,Chairs - Affect,4,401.42,1605.68,472.79,321.14,Patrick Moss
+ORD-1471,2022-09-22,North,Office Supplies,Storage,Storage - Send,1,264.74,264.74,62.56,0.0,Mrs. Jasmine Jacobson
+ORD-1472,2022-04-13,South,Furniture,Furnishings,Furnishings - Girl,6,297.63,1785.78,529.09,178.58,Jodi Rios
+ORD-1473,2023-06-29,East,Office Supplies,Binders,Binders - Owner,7,406.79,2847.53,842.56,284.75,Rachel Simpson
+ORD-1474,2023-05-09,East,Furniture,Tables,Tables - Her,2,466.09,932.18,239.33,46.61,Javier Wilkins
+ORD-1475,2022-07-21,North,Furniture,Bookcases,Bookcases - Friend,8,346.92,2775.36,379.77,555.07,Brett Padilla
+ORD-1476,2024-03-21,West,Office Supplies,Storage,Storage - Seek,8,60.63,485.04,117.77,0.0,Laurie Harvey
+ORD-1477,2022-11-27,West,Furniture,Furnishings,Furnishings - Nice,2,434.7,869.4,167.13,43.47,April Hernandez
+ORD-1478,2022-06-27,North,Technology,Machines,Machines - Live,1,353.63,353.63,37.09,17.68,Katrina Allen
+ORD-1479,2024-04-16,South,Furniture,Tables,Tables - Those,10,374.41,3744.1,187.33,748.82,Christopher Meadows
+ORD-1480,2023-03-05,East,Office Supplies,Binders,Binders - Should,4,425.92,1703.68,369.49,85.18,Joshua Hernandez
+ORD-1481,2022-03-18,South,Office Supplies,Binders,Binders - Skill,9,87.53,787.77,105.49,157.55,Holly Clark
+ORD-1482,2022-07-12,West,Furniture,Furnishings,Furnishings - Friend,10,362.15,3621.5,894.46,362.15,Heather Carter
+ORD-1483,2024-05-28,East,Furniture,Bookcases,Bookcases - Million,9,131.49,1183.41,341.6,59.17,Daniel Harris
+ORD-1484,2023-10-31,West,Technology,Accessories,Accessories - Agency,3,471.57,1414.71,250.05,70.74,Angela Hall
+ORD-1485,2023-11-30,East,Furniture,Furnishings,Furnishings - Lose,2,396.85,793.7,100.98,119.06,Jay Obrien
+ORD-1486,2022-10-01,South,Furniture,Bookcases,Bookcases - Popular,1,262.54,262.54,48.02,0.0,Christopher Jackson
+ORD-1487,2024-04-06,North,Technology,Phones,Phones - Democrat,5,236.86,1184.3,149.56,0.0,Lisa Jackson
+ORD-1488,2024-01-21,West,Office Supplies,Binders,Binders - Chance,5,140.47,702.35,154.94,35.12,Erin Lee
+ORD-1489,2022-06-25,East,Office Supplies,Paper,Paper - Wind,5,305.29,1526.45,189.21,228.97,David Dunn
+ORD-1490,2022-11-04,West,Office Supplies,Binders,Binders - Have,3,287.87,863.61,200.4,0.0,Jorge Houston
+ORD-1491,2024-01-15,South,Furniture,Furnishings,Furnishings - Among,3,298.19,894.57,258.74,178.91,Jeffrey Moore
+ORD-1492,2023-08-24,East,Office Supplies,Binders,Binders - Western,5,456.72,2283.6,539.15,342.54,Laura Key
+ORD-1493,2024-03-29,North,Technology,Accessories,Accessories - Magazine,2,476.41,952.82,265.61,47.64,Michael Hudson
+ORD-1494,2023-01-14,South,Technology,Accessories,Accessories - Side,3,411.52,1234.56,276.0,61.73,Jessica Leonard
+ORD-1495,2022-08-12,East,Technology,Accessories,Accessories - Total,9,280.76,2526.84,514.41,505.37,Suzanne Johnson
+ORD-1496,2022-10-11,South,Office Supplies,Art,Art - Fear,3,478.05,1434.15,304.7,215.12,Elizabeth Gibson
+ORD-1497,2023-01-24,North,Technology,Machines,Machines - Stay,3,55.71,167.13,42.74,0.0,James Hendrix
+ORD-1498,2022-04-03,East,Technology,Phones,Phones - Worker,10,155.38,1553.8,215.42,0.0,Nancy Jones
+ORD-1499,2022-11-30,North,Technology,Accessories,Accessories - Direction,3,335.95,1007.85,197.75,151.18,Michael Potter
+ORD-1500,2024-03-05,North,Office Supplies,Paper,Paper - Land,4,147.76,591.04,137.46,88.66,Sherri Spencer
